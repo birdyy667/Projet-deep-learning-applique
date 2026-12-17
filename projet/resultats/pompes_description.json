@@ -1,0 +1,312 @@
+{
+  "groupes": [
+    {
+      "Groupe": "anomaly-free",
+      "Nombre d'expériences": 1
+    },
+    {
+      "Groupe": "valve1",
+      "Nombre d'expériences": 16
+    },
+    {
+      "Groupe": "valve2",
+      "Nombre d'expériences": 4
+    },
+    {
+      "Groupe": "other",
+      "Nombre d'expériences": 14
+    }
+  ],
+  "capteurs": [
+    "Accelerometer1RMS",
+    "Accelerometer2RMS",
+    "Current",
+    "Pressure",
+    "Temperature",
+    "Thermocouple",
+    "Voltage",
+    "Volume Flow RateRMS"
+  ],
+  "experiences": [
+    {
+      "Groupe": "anomaly-free",
+      "Expérience": 1,
+      "Nombre de mesures": 9405,
+      "Durée (s)": 9960.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 0.0
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 1,
+      "Nombre de mesures": 1147,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 34.96
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 2,
+      "Nombre de mesures": 1145,
+      "Durée (s)": 1200.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.11
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 3,
+      "Nombre de mesures": 1075,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 31.35
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 4,
+      "Nombre de mesures": 1148,
+      "Durée (s)": 1201.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.19
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 5,
+      "Nombre de mesures": 1095,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 31.87
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 6,
+      "Nombre de mesures": 1154,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 34.92
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 7,
+      "Nombre de mesures": 1154,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.1
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 8,
+      "Nombre de mesures": 1094,
+      "Durée (s)": 1200.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 37.02
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 9,
+      "Nombre de mesures": 1144,
+      "Durée (s)": 1198.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 34.97
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 10,
+      "Nombre de mesures": 1148,
+      "Durée (s)": 1200.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.02
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 11,
+      "Nombre de mesures": 1146,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 34.99
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 12,
+      "Nombre de mesures": 1141,
+      "Durée (s)": 1200.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 34.97
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 13,
+      "Nombre de mesures": 1140,
+      "Durée (s)": 1200.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.0
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 14,
+      "Nombre de mesures": 1140,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.0
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 15,
+      "Nombre de mesures": 1139,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.03
+    },
+    {
+      "Groupe": "valve1",
+      "Expérience": 16,
+      "Nombre de mesures": 1150,
+      "Durée (s)": 1200.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.13
+    },
+    {
+      "Groupe": "valve2",
+      "Expérience": 1,
+      "Nombre de mesures": 1125,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.02
+    },
+    {
+      "Groupe": "valve2",
+      "Expérience": 2,
+      "Nombre de mesures": 1063,
+      "Durée (s)": 1200.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 31.33
+    },
+    {
+      "Groupe": "valve2",
+      "Expérience": 3,
+      "Nombre de mesures": 1129,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 34.99
+    },
+    {
+      "Groupe": "valve2",
+      "Expérience": 4,
+      "Nombre de mesures": 995,
+      "Durée (s)": 1058.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 39.7
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 1,
+      "Nombre de mesures": 745,
+      "Durée (s)": 780.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 25.23
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 2,
+      "Nombre de mesures": 780,
+      "Durée (s)": 1063.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 49.23
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 3,
+      "Nombre de mesures": 1137,
+      "Durée (s)": 1198.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.0
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 4,
+      "Nombre de mesures": 1191,
+      "Durée (s)": 1256.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 33.17
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 5,
+      "Nombre de mesures": 1155,
+      "Durée (s)": 1208.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.5
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 6,
+      "Nombre de mesures": 1147,
+      "Durée (s)": 1200.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.05
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 7,
+      "Nombre de mesures": 1090,
+      "Durée (s)": 1141.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 31.83
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 8,
+      "Nombre de mesures": 1147,
+      "Durée (s)": 1202.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.14
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 9,
+      "Nombre de mesures": 1144,
+      "Durée (s)": 1199.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 35.05
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 10,
+      "Nombre de mesures": 1327,
+      "Durée (s)": 1398.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 44.16
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 11,
+      "Nombre de mesures": 1190,
+      "Durée (s)": 1254.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 37.9
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 12,
+      "Nombre de mesures": 1048,
+      "Durée (s)": 1203.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 29.48
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 13,
+      "Nombre de mesures": 923,
+      "Durée (s)": 1134.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 28.71
+    },
+    {
+      "Groupe": "other",
+      "Expérience": 14,
+      "Nombre de mesures": 905,
+      "Durée (s)": 951.0,
+      "Nombre de capteurs": 8,
+      "Anomalies (%)": 33.37
+    }
+  ]
+}
