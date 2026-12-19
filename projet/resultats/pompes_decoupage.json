@@ -1,0 +1,179 @@
+{
+  "experiences": [
+    {
+      "Partie": "train",
+      "Expérience": "anomaly-free/anomaly-free",
+      "Nombre de mesures": 9405
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve1/0",
+      "Nombre de mesures": 1147
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve1/1",
+      "Nombre de mesures": 1145
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve1/2",
+      "Nombre de mesures": 1075
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve1/3",
+      "Nombre de mesures": 1148
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve1/4",
+      "Nombre de mesures": 1095
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve1/5",
+      "Nombre de mesures": 1154
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve1/6",
+      "Nombre de mesures": 1154
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve1/7",
+      "Nombre de mesures": 1094
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve2/0",
+      "Nombre de mesures": 1125
+    },
+    {
+      "Partie": "val",
+      "Expérience": "valve2/1",
+      "Nombre de mesures": 1063
+    },
+    {
+      "Partie": "val",
+      "Expérience": "other/1",
+      "Nombre de mesures": 745
+    },
+    {
+      "Partie": "val",
+      "Expérience": "other/2",
+      "Nombre de mesures": 780
+    },
+    {
+      "Partie": "val",
+      "Expérience": "other/3",
+      "Nombre de mesures": 1137
+    },
+    {
+      "Partie": "val",
+      "Expérience": "other/4",
+      "Nombre de mesures": 1191
+    },
+    {
+      "Partie": "val",
+      "Expérience": "other/5",
+      "Nombre de mesures": 1155
+    },
+    {
+      "Partie": "val",
+      "Expérience": "other/6",
+      "Nombre de mesures": 1147
+    },
+    {
+      "Partie": "val",
+      "Expérience": "other/7",
+      "Nombre de mesures": 1090
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve1/8",
+      "Nombre de mesures": 1144
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve1/9",
+      "Nombre de mesures": 1148
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve1/10",
+      "Nombre de mesures": 1146
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve1/11",
+      "Nombre de mesures": 1141
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve1/12",
+      "Nombre de mesures": 1140
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve1/13",
+      "Nombre de mesures": 1140
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve1/14",
+      "Nombre de mesures": 1139
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve1/15",
+      "Nombre de mesures": 1150
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve2/2",
+      "Nombre de mesures": 1129
+    },
+    {
+      "Partie": "test",
+      "Expérience": "valve2/3",
+      "Nombre de mesures": 995
+    },
+    {
+      "Partie": "test",
+      "Expérience": "other/8",
+      "Nombre de mesures": 1147
+    },
+    {
+      "Partie": "test",
+      "Expérience": "other/9",
+      "Nombre de mesures": 1144
+    },
+    {
+      "Partie": "test",
+      "Expérience": "other/10",
+      "Nombre de mesures": 1327
+    },
+    {
+      "Partie": "test",
+      "Expérience": "other/11",
+      "Nombre de mesures": 1190
+    },
+    {
+      "Partie": "test",
+      "Expérience": "other/12",
+      "Nombre de mesures": 1048
+    },
+    {
+      "Partie": "test",
+      "Expérience": "other/13",
+      "Nombre de mesures": 923
+    },
+    {
+      "Partie": "test",
+      "Expérience": "other/14",
+      "Nombre de mesures": 905
+    }
+  ]
+}

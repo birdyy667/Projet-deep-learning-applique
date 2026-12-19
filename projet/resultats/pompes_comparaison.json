@@ -1,0 +1,754 @@
+{
+  "statut": "Comparaison provisoire : autoencodeur en attente.",
+  "reference": "PCA",
+  "comparaison_complete": false,
+  "economie_autoencodeur": null,
+  "bilans": {
+    "PCA": {
+      "anomalies": 17,
+      "a_temps": 1,
+      "tardives": 0,
+      "manquees": 16,
+      "fausses_alertes": 0,
+      "heures_normales": 3.3791666666666664,
+      "seuil": 341.5412902832031,
+      "fausses_alertes_par_heure": 0.0,
+      "cout_mensuel": 18882.352941176472,
+      "details": [
+        {
+          "experience": "valve1/0",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/1",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        },
+        {
+          "experience": "valve1/2",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20472222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/3",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/4",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/5",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/6",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20666666666666667,
+          "delais": []
+        },
+        {
+          "experience": "valve1/7",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve2/0",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        },
+        {
+          "experience": "valve2/1",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        },
+        {
+          "experience": "other/1",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.1527777777777778,
+          "delais": []
+        },
+        {
+          "experience": "other/2",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.10583333333333333,
+          "delais": []
+        },
+        {
+          "experience": "other/3",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        },
+        {
+          "experience": "other/4",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.22416666666666665,
+          "delais": []
+        },
+        {
+          "experience": "other/5",
+          "anomalies": 1,
+          "a_temps": 1,
+          "tardives": 0,
+          "manquees": 0,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": [
+            7.0
+          ]
+        },
+        {
+          "experience": "other/6",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "other/7",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        }
+      ]
+    },
+    "Isolation Forest": {
+      "anomalies": 17,
+      "a_temps": 1,
+      "tardives": 0,
+      "manquees": 16,
+      "fausses_alertes": 0,
+      "heures_normales": 3.3791666666666664,
+      "seuil": 0.7015103938887258,
+      "fausses_alertes_par_heure": 0.0,
+      "cout_mensuel": 18882.352941176472,
+      "details": [
+        {
+          "experience": "valve1/0",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/1",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        },
+        {
+          "experience": "valve1/2",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20472222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/3",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/4",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/5",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve1/6",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20666666666666667,
+          "delais": []
+        },
+        {
+          "experience": "valve1/7",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "valve2/0",
+          "anomalies": 1,
+          "a_temps": 1,
+          "tardives": 0,
+          "manquees": 0,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": [
+            70.0
+          ]
+        },
+        {
+          "experience": "valve2/1",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        },
+        {
+          "experience": "other/1",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.1527777777777778,
+          "delais": []
+        },
+        {
+          "experience": "other/2",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.10583333333333333,
+          "delais": []
+        },
+        {
+          "experience": "other/3",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        },
+        {
+          "experience": "other/4",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.22416666666666665,
+          "delais": []
+        },
+        {
+          "experience": "other/5",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        },
+        {
+          "experience": "other/6",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20722222222222222,
+          "delais": []
+        },
+        {
+          "experience": "other/7",
+          "anomalies": 1,
+          "a_temps": 0,
+          "tardives": 0,
+          "manquees": 1,
+          "fausses_alertes": 0,
+          "heures_normales": 0.20694444444444443,
+          "delais": []
+        }
+      ]
+    }
+  },
+  "details": [
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve1/0",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve1/1",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve1/2",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve1/3",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve1/4",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve1/5",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve1/6",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve1/7",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve2/0",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "valve2/1",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "other/1",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "other/2",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "other/3",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "other/4",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "other/5",
+      "Anomalies": 1,
+      "À temps": 1,
+      "Tardives": 0,
+      "Manquées": 0,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": 7.0
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "other/6",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "PCA",
+      "Expérience": "other/7",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve1/0",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve1/1",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve1/2",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve1/3",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve1/4",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve1/5",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve1/6",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve1/7",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve2/0",
+      "Anomalies": 1,
+      "À temps": 1,
+      "Tardives": 0,
+      "Manquées": 0,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": 70.0
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "valve2/1",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "other/1",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "other/2",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "other/3",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "other/4",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "other/5",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "other/6",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    },
+    {
+      "Méthode": "Isolation Forest",
+      "Expérience": "other/7",
+      "Anomalies": 1,
+      "À temps": 0,
+      "Tardives": 0,
+      "Manquées": 1,
+      "Fausses alertes": 0,
+      "Fausses alertes/h": 0.0,
+      "Premier délai (s)": "Non détectée"
+    }
+  ]
+}
